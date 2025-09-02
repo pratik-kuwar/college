@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #b8b8b8;
+  }
+  
+  h1 {
+    color: #ffffff;
+    padding: 18px 15px 18px 15px;
+    background-color:#ff0000;
+    margin: 29px 30px 10px 30px;
+    border-radius: 10px;
+  }
+  
+  #bus-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+  }
+  
+  .bus-card {
+    background-color: #ffffff;
+    width: 80%;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(76, 58, 58, 0.189);
+    text-align: left;
+  }
+  
+  .bus-info h3 {
+    color: #d32f2f;
+  }
+  
+  .book-btn {
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+   margin-left: 1px;
+   float: right;
+  }
+  
+  .book-btn:hover {
+    background-color: #388e3c;
+  }
+  
